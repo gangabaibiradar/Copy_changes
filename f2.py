@@ -1,1 +1,1 @@
-print("This is file2 for cloning session")
+print("This is file2 for clone,fetch,pull topics session")
